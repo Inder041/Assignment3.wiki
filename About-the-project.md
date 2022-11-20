@@ -1,0 +1,1 @@
+This was the assignment given us by our mentor. I completed the assignment in due time. I was learning everything eagerly and excited too while doing this assignment. The motive behind this assignment was to have a basic understanding of the html and css.
